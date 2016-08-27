@@ -60,7 +60,11 @@ If the control attribute is present, controls will be shown:
 
     <div class="slide" data-glider-controls>
 
-You can also specify the position for the controls:
+If the links attribute is present, links to each slide will be shown:
+
+    <div class="slide" data-glider-links>
+
+You can also specify the position for the controls and links:
 
     <div class="slide" data-glider-controls="glider-top">
 
