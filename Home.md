@@ -36,7 +36,7 @@ Glider doesn't mind what you put in your list, or how you style it. It will take
 
 ## Attributes
 
-You can customise behaviour using HTML attributes on your container element.
+You can customise behaviour using HTML attributes on your container element. You can use any combination of these attributes.
 
 ### Right to Left
 
