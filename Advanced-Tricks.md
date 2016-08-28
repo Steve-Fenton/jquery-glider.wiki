@@ -1,4 +1,19 @@
-## Animating Slide Contents
+## JavaScript Disabled
+
+You can handle disabled JavaScript situations using the following style on your elements:
+
+    /* Recommended style...
+        only show first item in glider targets unless JavaScript runs 
+    */
+    .slide > ul > li {
+        display: none;
+    }
+
+    .slide > ul > li:first-child {
+        display: block;
+    }
+
+## Slide States
 
 Slides are given different classes to tell you what is happening. You can add behaviour to the slides and their contents based on these states.
 
