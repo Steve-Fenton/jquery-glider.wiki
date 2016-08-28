@@ -3,7 +3,7 @@
 You can handle disabled JavaScript situations using the following style on your elements:
 
     /* Recommended style...
-        only show first item in glider targets unless JavaScript runs 
+        only show first item in glider targets unless/until JavaScript runs 
     */
     .slide > ul > li {
         display: none;
