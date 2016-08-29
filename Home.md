@@ -116,8 +116,49 @@ The link control has links for each slide. You pass a class name (or empty strin
 
     var linkControl = slider.getLinkControl('class-name', function (idx) { return idx + 1; });
 
+## Glider Properties
 
+### id
 
+A page-unique id for a glider. Allows you to link the container element back to the glider object via the `data-glider-id` attribute.
+
+    glider.id
+
+### container
+
+A jQuery object for the container element.
+
+   glider.container
+
+### list
+
+A jQuery object for the list element.
+
+    glider.list
+
+### items
+
+A jQuery collection for the list items.
+
+    glider.items
+
+### currentSlide
+
+The index of the current slide.
+
+    glider.currentSlide
+
+### autoplay
+
+Whether the glider is set to autoplay.
+
+    glider.autoplay
+
+### interval
+
+The time in milliseconds between slides.
+
+    glider.interval
 
 
 
