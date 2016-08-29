@@ -15,7 +15,7 @@ You can subscribe to all of these states using the events below. The slide event
 This event fires when a slide is marked for arriving.
 
     $window.on('gliderSlideArriving', function(e, glider, slide) {
-        console.log('Arriving: ' + slide.text());
+        console.log('Arriving: ' + glider.id + ' : ' + slide.text());
     });
 
 ## gliderSlideSelected
@@ -23,7 +23,7 @@ This event fires when a slide is marked for arriving.
 This event fires when a slide has come into view.
 
     $window.on('gliderSlideSelected', function(e, glider, slide) {
-        console.log('Selected: ' + slide.text());
+        console.log('Selected: ' + glider.id + ' : ' + slide.text());
     });
 
 ## gliderSlideLeaving
@@ -31,7 +31,7 @@ This event fires when a slide has come into view.
 This event fires when a slide is marked as leaving.
 
     $window.on('gliderSlideLeaving', function(e, glider, slide) {
-        console.log('Leaving: ' + slide.text());
+        console.log('Leaving: ' + glider.id + ' : ' + slide.text());
     });
 
 ## gliderResizeDone
