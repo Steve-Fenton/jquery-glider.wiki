@@ -49,3 +49,13 @@ The following example removed headings for both the `leaving` and `arriving` sta
         /* Removal speed */
         transition: opacity 0.2s ease;
     }
+
+## Placing Controls Outside
+
+You can place the controls outside of the glider by passing an ancestor selector. The selector will place the controls in the first matching ancestor of the glider element. For example:
+
+    var gliders = $('.slide').glider({
+        controls: 'div'
+    });
+
+The element with the class `.slide` will be converted into a slider and the controls will placed in the first `div` element above that element in the DOM.
